@@ -39,9 +39,6 @@ on boot
     chmod 0664 /dev/cpuset/abnormal/tasks
     chmod 0664 /dev/cpuset/abnormal/cpus
 
-    # SSWAP
-    write /proc/sys/vm/swappiness 160
-
 on init
     # setup cgroup freezer for freecess
     mkdir /dev/freezer
